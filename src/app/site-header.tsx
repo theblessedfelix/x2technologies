@@ -12,7 +12,7 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <Link className="brand" href="/" aria-label="X2 Technologies home">
-        <Image src="/logo.png" alt="X2 Technologies" width={160} height={160} priority />
+        <Image src="/logo.png" alt="X2 Technologies" width={180} height={180} priority />
       </Link>
 
       <nav className="desktop-nav" aria-label="Primary navigation">
@@ -42,7 +42,6 @@ export function SiteHeader() {
           </div>
         </div>
         <Link href="/use-cases">Use Cases</Link>
-        <Link href="/contact">Contact</Link>
       </nav>
 
       <ContactTrigger className="header-cta">Contact us</ContactTrigger>

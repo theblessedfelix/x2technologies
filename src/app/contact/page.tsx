@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { ContactForm } from "../contact-form";
-import { ContactModal } from "../contact-modal";
 import { SiteFooter } from "../site-footer";
 import { SiteHeader } from "../site-header";
 
@@ -43,7 +42,6 @@ export default function ContactPage() {
       </section>
 
       <SiteFooter />
-      <ContactModal />
     </main>
   );
 }
