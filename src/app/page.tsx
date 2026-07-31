@@ -2,7 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { SolutionIcon } from "./components/solution-icon";
 import { ContactModal, ContactTrigger } from "./contact-modal";
+import { ClientLogoCarousel } from "./components/client-logo-carousel";
 import { SiteFooter } from "./site-footer";
+// import { QuickNav } from "./components/quick-nav";
 import { SiteHeader } from "./site-header";
 import { solutions } from "./solutions/data";
 
@@ -29,7 +31,7 @@ const strengths = [
   }
 ];
 
-const clientLogos = Array.from({ length: 28 }, (_, index) => ({
+const clientLogos = Array.from({ length: 44 }, (_, index) => ({
   src: `/clients/client-${index + 1}.png`,
   alt: `Client logo ${index + 1}`
 }));
@@ -82,6 +84,7 @@ export default function Home() {
   return (
     <main>
       <SiteHeader />
+      {/* <QuickNav /> */}
 
       <section className="hero" id="top">
         <div className="hero-content">
@@ -155,16 +158,7 @@ export default function Home() {
 
       <section className="clients" id="clients" aria-labelledby="clients-title">
         <h2 id="clients-title">Trusted by 25+ Organizations Across Different Industries</h2>
-        <div className="client-marquee" aria-label="Featured clients">
-          <div className="client-track">
-            {clientLogos.map((client) => (
-              <Image key={client.alt} src={client.src} alt={client.alt} width={230} height={90} />
-            ))}
-            {clientLogos.map((client) => (
-              <Image key={`${client.alt}-duplicate`} src={client.src} alt="" width={230} height={90} aria-hidden="true" />
-            ))}
-          </div>
-        </div>
+        <ClientLogoCarousel logos={clientLogos} />
       </section>
 
       <section className="services" id="solutions">
