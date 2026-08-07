@@ -31,7 +31,7 @@ const strengths = [
   }
 ];
 
-const clientLogos = Array.from({ length: 44 }, (_, index) => ({
+const clientLogos = Array.from({ length: 45 }, (_, index) => ({
   src: `/clients/client-${index + 1}.png`,
   alt: `Client logo ${index + 1}`
 }));
